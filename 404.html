@@ -1,3 +1,288 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="color-scheme" content="dark"><title>Page not found | Ronilo Gayutin III</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/styles.css"></head>
-<body class="grid min-h-screen place-items-center p-6 text-center font-sans bg-midnight text-white"><main><h1 class="text-5xl">Page not found</h1><p class="mt-4">This address has no page. Everything is now on the home page.</p><a href="/" class="btn mt-8 bg-electric text-white hover:bg-sunset">Go to home page</a></main></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Page not found | Ronilo Gayutin III</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      .error-page {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        min-height: 100svh;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 78% 45%, rgb(37 99 235 / 14%), transparent 34rem),
+          var(--color-midnight);
+      }
+
+      .error-header,
+      .error-footer,
+      .error-main {
+        width: min(100% - 3rem, 76rem);
+        margin-inline: auto;
+      }
+
+      .error-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 5rem;
+        border-bottom: 1px solid rgb(255 255 255 / 18%);
+      }
+
+      .error-brand {
+        font-size: 1.25rem;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+      }
+
+      .error-location,
+      .error-footer {
+        color: rgb(255 255 255 / 65%);
+        font-size: 0.875rem;
+      }
+
+      .error-location {
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .error-main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.9fr);
+        align-items: center;
+        gap: clamp(2rem, 7vw, 7rem);
+        padding-block: 4rem;
+      }
+
+      .error-copy {
+        max-width: 34rem;
+      }
+
+      .error-kicker {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 1.25rem;
+        color: var(--color-sunset);
+        font-family: var(--font-mono);
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .error-kicker::before {
+        width: 2rem;
+        height: 2px;
+        background: currentColor;
+        content: "";
+      }
+
+      .error-title {
+        max-width: 10ch;
+        font-size: clamp(2.75rem, 6vw, 5rem);
+        font-weight: 800;
+        letter-spacing: -0.055em;
+        line-height: 0.98;
+        text-wrap: balance;
+      }
+
+      .error-message {
+        max-width: 30rem;
+        margin-top: 1.5rem;
+        color: rgb(255 255 255 / 72%);
+      }
+
+      .error-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem 1.75rem;
+        margin-top: 2rem;
+      }
+
+      .error-home {
+        gap: 0.75rem;
+        background: var(--color-sunset);
+        color: var(--color-midnight);
+      }
+
+      .error-home:hover {
+        background: var(--color-white);
+      }
+
+      .error-home svg {
+        width: 1.125rem;
+        height: 1.125rem;
+        transition: translate 150ms ease;
+      }
+
+      .error-home:hover svg {
+        translate: 0.2rem 0;
+      }
+
+      .error-projects {
+        color: var(--color-electric);
+        font-weight: 600;
+        text-decoration: underline;
+        text-decoration-color: var(--color-sunset);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.35em;
+      }
+
+      .error-projects:hover {
+        color: var(--color-sunset);
+      }
+
+      .error-art {
+        position: relative;
+        display: grid;
+        min-height: clamp(17rem, 34vw, 27rem);
+        place-items: center;
+        isolation: isolate;
+      }
+
+      .error-art::before,
+      .error-art::after {
+        position: absolute;
+        z-index: -1;
+        content: "";
+      }
+
+      .error-art::before {
+        inset: 9% 3% 3% 15%;
+        border: 1px solid rgb(255 255 255 / 18%);
+        background-image: linear-gradient(rgb(255 255 255 / 5%) 1px, transparent 1px),
+          linear-gradient(90deg, rgb(255 255 255 / 5%) 1px, transparent 1px);
+        background-size: 2rem 2rem;
+        rotate: -5deg;
+      }
+
+      .error-art::after {
+        top: 8%;
+        right: 7%;
+        width: 5rem;
+        height: 5rem;
+        background: var(--color-sunset);
+        rotate: 12deg;
+      }
+
+      .error-number {
+        color: var(--color-electric);
+        font-size: clamp(10rem, 23vw, 19rem);
+        font-weight: 800;
+        letter-spacing: -0.1em;
+        line-height: 0.8;
+        text-shadow: 0.08em 0.08em 0 var(--color-midnight), 0.1em 0.1em 0 var(--color-sunset);
+      }
+
+      .error-stamp {
+        position: absolute;
+        right: 0;
+        bottom: 8%;
+        padding: 0.6rem 0.9rem;
+        border: 1px solid rgb(255 255 255 / 35%);
+        background: var(--color-midnight);
+        color: var(--color-white);
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        rotate: -5deg;
+      }
+
+      .error-footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-block: 1.25rem;
+        border-top: 1px solid rgb(255 255 255 / 18%);
+      }
+
+      @media (max-width: 48rem) {
+        .error-main {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+          padding-block: 3.5rem 2rem;
+        }
+
+        .error-art {
+          min-height: clamp(12rem, 52vw, 20rem);
+          grid-row: 1;
+        }
+
+        .error-number {
+          font-size: clamp(10rem, 43vw, 16rem);
+        }
+
+        .error-art::after {
+          width: 3.5rem;
+          height: 3.5rem;
+        }
+      }
+
+      @media (max-width: 30rem) {
+        .error-header,
+        .error-footer,
+        .error-main {
+          width: min(100% - 2rem, 76rem);
+        }
+
+        .error-location {
+          font-size: 0.7rem;
+        }
+
+        .error-footer {
+          flex-direction: column;
+          gap: 0.25rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .error-home svg {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="error-page bg-midnight font-sans text-lg leading-relaxed text-white antialiased">
+    <header class="error-header">
+      <a class="error-brand" href="/#home" aria-label="Ronilo Gayutin III home">RGIII</a>
+      <span class="error-location">Puerto Princesa, Palawan</span>
+    </header>
+
+    <main class="error-main">
+      <section class="error-copy" aria-labelledby="error-title">
+        <p class="error-kicker">Error 404</p>
+        <h1 class="error-title" id="error-title">This page went off the map.</h1>
+        <p class="error-message">
+          The link may be outdated, or the page may have moved. Let’s get you back on track.
+        </p>
+        <div class="error-actions">
+          <a class="btn error-home" href="/">
+            Back to homepage
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a class="error-projects" href="/#projects">Explore my work</a>
+        </div>
+      </section>
+
+      <div class="error-art" aria-hidden="true">
+        <span class="error-number">404</span>
+        <span class="error-stamp">PAGE NOT FOUND</span>
+      </div>
+    </main>
+
+    <footer class="error-footer">
+      <span>Ronilo Gayutin III</span>
+      <span>Thanks for stopping by.</span>
+    </footer>
+  </body>
+</html>

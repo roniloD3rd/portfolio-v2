@@ -7,6 +7,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-black: #000000;
+    --color-navy: #001f3f;
     --color-midnight: #0b1020;
     --color-white: #ffffff;
     --spacing: 0.25rem;
@@ -467,6 +468,9 @@
   }
   .bg-midnight {
     background-color: var(--color-midnight);
+  }
+  .bg-navy {
+    background-color: var(--color-navy);
   }
   .bg-electric {
     background-color: var(--color-electric);

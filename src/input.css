@@ -6,6 +6,7 @@
 @custom-variant js (html.js &);
 
 @theme {
+  --color-navy: #001f3f;
   --color-midnight: #0b1020;
   --color-electric: #2563eb;
   --color-sunset: #f97316;
