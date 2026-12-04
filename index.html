@@ -1,208 +1,1502 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<script>document.documentElement.classList.add('js')</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ronilo Gayutin III | Web Developer and IT Support in Palawan</title>
-<meta name="description" content="Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines.">
-<meta name="author" content="Ronilo B. Gayutin III">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="canonical" href="https://ronilogayutin3.netlify.app/">
-<meta property="og:type" content="profile">
-<meta property="og:site_name" content="Ronilo Gayutin III">
-<meta property="og:title" content="Ronilo Gayutin III | Web Developer and IT Support">
-<meta property="og:description" content="Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines.">
-<meta property="og:url" content="https://ronilogayutin3.netlify.app/">
-<meta property="og:image" content="https://ronilogayutin3.netlify.app/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_PH">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/firasans-extrabold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script>
-/* If a local image is missing, load it from the live site (handy for previewing) */
-document.addEventListener('error',function(e){var i=e.target;if(i.tagName!=='IMG'||i.dataset.retried)return;var s=i.getAttribute('src')||'';if(s.indexOf('assets/')!==0)return;i.dataset.retried=1;i.src='https://ronilogayutin3.netlify.app/'+s;},true);
-</script>
-<script src="main.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Ronilo B. Gayutin III", "alternateName": "Ronilo Gayutin", "url": "https://ronilogayutin3.netlify.app/", "image": "https://ronilogayutin3.netlify.app/assets/images/portrait.webp", "jobTitle": ["Web Developer", "IT Support Specialist", "Part-time Faculty"], "description": "Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines.", "address": {"@type": "PostalAddress", "addressLocality": "Puerto Princesa City", "addressRegion": "Palawan", "addressCountry": "PH"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Holy Trinity University"}, "knowsAbout": ["Web development", "Computer networking", "IT support", "Programming", "Photography", "Video editing"], "sameAs": ["https://www.facebook.com/ronilo.gayutin/", "https://ph.linkedin.com/in/ronilogayutind3rd", "https://youtube.com/@ronilogayutin"]}}</script>
-</head>
-<body class="bg-white font-sans text-lg leading-relaxed text-black antialiased dark:bg-black dark:text-white">
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-orange focus:px-4 focus:py-2">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ronilo Gayutin III | Web Developer and IT Support in Palawan</title>
+    <meta
+      name="description"
+      content="Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines."
+    />
+    <meta name="author" content="Ronilo B. Gayutin III" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="canonical" href="https://ronilogayutin3.netlify.app/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Ronilo Gayutin III" />
+    <meta
+      property="og:title"
+      content="Ronilo Gayutin III | Web Developer and IT Support"
+    />
+    <meta
+      property="og:description"
+      content="Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines."
+    />
+    <meta property="og:url" content="https://ronilogayutin3.netlify.app/" />
+    <meta
+      property="og:image"
+      content="https://ronilogayutin3.netlify.app/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_PH" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="fonts/firasans-extrabold.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      /* If a local image is missing, load it from the live site (handy for previewing) */
+      document.addEventListener(
+        "error",
+        function (e) {
+          var i = e.target;
+          if (i.tagName !== "IMG" || i.dataset.retried) return;
+          var s = i.getAttribute("src") || "";
+          if (s.indexOf("assets/") !== 0) return;
+          i.dataset.retried = 1;
+          i.src = "https://ronilogayutin3.netlify.app/" + s;
+        },
+        true,
+      );
+    </script>
+    <script src="main.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Ronilo B. Gayutin III",
+          "alternateName": "Ronilo Gayutin",
+          "url": "https://ronilogayutin3.netlify.app/",
+          "image": "https://ronilogayutin3.netlify.app/assets/images/portrait.webp",
+          "jobTitle": [
+            "Web Developer",
+            "IT Support Specialist",
+            "Part-time Faculty"
+          ],
+          "description": "Ronilo Gayutin III is a web developer, IT support specialist and part-time IT faculty member in Puerto Princesa City, Palawan, Philippines.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Puerto Princesa City",
+            "addressRegion": "Palawan",
+            "addressCountry": "PH"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Holy Trinity University"
+          },
+          "knowsAbout": [
+            "Web development",
+            "Computer networking",
+            "IT support",
+            "Programming",
+            "Photography",
+            "Video editing"
+          ],
+          "sameAs": [
+            "https://www.facebook.com/ronilo.gayutin/",
+            "https://ph.linkedin.com/in/ronilogayutind3rd",
+            "https://youtube.com/@ronilogayutin"
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body
+    class="bg-midnight font-sans text-lg leading-relaxed text-white antialiased"
+  >
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-sunset focus:px-4 focus:py-2"
+      >Skip to content</a
+    >
 
-<header class="sticky top-0 z-40 border-b border-black/15 bg-white dark:border-white/20 dark:bg-black">
-  <nav class="wrap flex h-16 items-center justify-between" aria-label="Main">
-    <a href="#home" class="text-xl font-extrabold">RGIII</a>
-    <button id="menu-btn" type="button" class="hidden h-11 w-11 place-items-center js:grid md:!hidden" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
-      <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path id="menu-icon" d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <ul id="menu" class="absolute inset-x-0 top-16 flex flex-col border-b border-black/15 bg-white dark:border-white/20 dark:bg-black px-5 py-3 md:static md:flex-row md:gap-8 md:border-0 md:p-0"><li><a class="navlink" href="#about">About</a></li><li><a class="navlink" href="#skills">Skills</a></li><li><a class="navlink" href="#certifications">Certifications</a></li><li><a class="navlink" href="#projects">Projects</a></li><li><a class="navlink" href="#contact">Contact</a></li></ul>
-  </nav>
-</header>
+    <header
+      class="sticky top-0 z-40 border-b border-white/25 bg-midnight"
+    >
+      <nav
+        class="wrap flex h-16 items-center justify-between"
+        aria-label="Main"
+      >
+        <a href="#home" class="text-xl font-extrabold">RGIII</a>
+        <button
+          id="menu-btn"
+          type="button"
+          class="hidden h-11 w-11 place-items-center js:grid md:!hidden"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            class="h-7 w-7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path id="menu-icon" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <ul
+          id="menu"
+          class="absolute inset-x-0 top-16 flex flex-col border-b border-white/25 bg-midnight px-5 py-3 md:static md:flex-row md:gap-8 md:border-0 md:p-0"
+        >
+          <li><a class="navlink" href="#about">About</a></li>
+          <li><a class="navlink" href="#skills">Skills</a></li>
+          <li><a class="navlink" href="#certifications">Certifications</a></li>
+          <li><a class="navlink" href="#projects">Projects</a></li>
+          <li><a class="navlink" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<main id="main">
-<section id="home">
-  <div class="wrap grid gap-10 py-10 md:grid-cols-[1.2fr_1fr] md:items-center md:gap-12 md:py-16 lg:min-h-[calc(100svh-4rem)]">
-    <div>
-      <h1>
-        <span class="block text-[clamp(3.25rem,14vw,5.5rem)] leading-[.92] tracking-tight md:text-[clamp(3.25rem,8.2vw,7rem)]">Ronilo Gayutin III</span>
-        <span class="mt-6 block text-xl font-semibold text-navy dark:text-orange sm:text-2xl">Web developer, IT support and part-time faculty</span>
-      </h1>
-      <p class="mt-4 max-w-md">I’m from Palawan. I make web apps, fix computers and networks, and teach programming in Puerto Princesa City.</p>
-      <div class="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
-        <a href="#projects" class="btn bg-black text-white hover:bg-navy dark:bg-orange dark:text-black dark:hover:bg-white">See my work</a>
-        <a id="cv" href="assets/Ronilo-Gayutin-CV.pdf" download class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white">Download CV</a>
-      </div>
-    </div>
-    <div class="portrait" id="portrait">
-      <div class="frame">
-        <img src="assets/images/portrait.webp" alt="Portrait of Ronilo Gayutin III" fetchpriority="high" width="640" height="800">
-        <img class="tone" src="assets/images/portrait.webp" alt="" aria-hidden="true" width="640" height="800">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="on-dark bg-navy py-20 text-white sm:py-28">
-  <div class="wrap about">
-    <figure class="about-photo"><img src="assets/images/photog.webp" alt="Ronilo Gayutin III with his camera" loading="lazy" decoding="async" class="h-full w-full object-cover" ></figure>
-    <div class="about-text">
-      <h2 class="h2">About me</h2>
-      <p class="mt-6">For nearly 8 years I was the <strong>system and network administrator</strong>, <strong>computer technician</strong> and <strong>web administrator</strong> at a prominent school in Palawan. I looked after its IT infrastructure, kept the network running and helped people when things broke.</p>
-      <p class="mt-4">Now I teach <strong>programming</strong>, <strong>computer networks</strong> and <strong>web development</strong> part-time. Teaching keeps me studying too, through online training and by trying new tools.</p>
-      <p class="mt-4">Outside class I take photos, edit video and run marathons. The camera trained me to notice details, which helps when I design a screen.</p>
-      <dl class="mt-10 divide-y divide-white/25 border-y border-white/25">
-        <div class="fact"><dt>Education</dt><dd>BS Computer Science, Holy Trinity University</dd></div>
-        <div class="fact"><dt>Eligibility</dt><dd>Civil Service (Professional) Passer</dd></div>
-        <div class="fact"><dt>Based in</dt><dd>Puerto Princesa City, Philippines</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="py-20 sm:py-28">
-  <div class="wrap">
-    <h2 class="h2">Skills</h2>
-    <div class="mt-10 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3"><div><h3 class="border-b-4 border-orange pb-2 text-lg font-extrabold">Web and programming</h3><ul class="mt-4 space-y-2"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>WordPress</li><li>VB.Net</li><li>Python</li></ul></div><div><h3 class="border-b-4 border-orange pb-2 text-lg font-extrabold">Frameworks and libraries</h3><ul class="mt-4 space-y-2"><li>React Native</li><li>Laravel</li><li>Bootstrap</li><li>Tailwind CSS</li></ul></div><div><h3 class="border-b-4 border-orange pb-2 text-lg font-extrabold">Databases and systems</h3><ul class="mt-4 space-y-2"><li>MySQL</li><li>Microsoft SQL Server</li><li>Microsoft Windows</li></ul></div><div><h3 class="border-b-4 border-orange pb-2 text-lg font-extrabold">Design and productivity</h3><ul class="mt-4 space-y-2"><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Premiere Pro</li><li>Canva</li><li>VS Code</li><li>Microsoft Office</li><li>Google Cloud</li></ul></div><div><h3 class="border-b-4 border-orange pb-2 text-lg font-extrabold">IT support</h3><ul class="mt-4 space-y-2"><li>Hardware installation and troubleshooting</li><li>Software installation and configuration</li><li>Network installation and troubleshooting</li></ul></div></div>
-  </div>
-</section>
-
-<section id="certifications" class="border-t border-black/15 dark:border-white/20 py-20 sm:py-24">
-  <div class="wrap">
-    <h2 class="h2">Certifications and badges</h2>
-    <p class="mt-4 max-w-xl">From online training, including Google Cybersecurity, Google IT Support, and web design.</p>
-    <ul class="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 lg:grid-cols-6"><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/google-cybersec.webp" alt="Google Cybersecurity badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Google Cybersecurity</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/google-it.webp" alt="Google IT Support badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Google IT Support</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/intro-cybersecurity.webp" alt="Intro to Cybersecurity badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Intro to Cybersecurity</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/cybersecurity-basics.webp" alt="Cybersecurity Basics badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Cybersecurity Basics</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/cybersecurity-foundation.webp" alt="Cybersecurity Foundation badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Cybersecurity Foundation</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/network-security.webp" alt="Network Security badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Network Security</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/network-defense.webp" alt="Network Defense badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Network Defense</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/networking-essentials.webp" alt="Networking Essentials badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Networking Essentials</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/os-administration.webp" alt="OS Administration badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">OS Administration</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/hardware-basics.webp" alt="Hardware Basics badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">Hardware Basics</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/html-essentials.webp" alt="HTML Essentials badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">HTML Essentials</p></li><li class="badge text-center" tabindex="0"><div class="grid aspect-square place-items-center p-2"><img src="assets/badges/css-essentials.webp" alt="CSS Essentials badge" loading="lazy" decoding="async" class="max-h-full max-w-full object-contain" ></div><p class="mt-2 text-base leading-snug">CSS Essentials</p></li></ul>
-  </div>
-</section>
-
-<section id="projects" class="py-20 sm:py-28">
-  <div class="wrap">
-    <h2 class="h2">Projects</h2>
-    <div id="tabs" class="mt-8 hidden flex-wrap gap-x-8 border-b border-black/20 dark:border-white/25 js:flex" role="tablist" aria-label="Project type">
-      <button class="tab" role="tab" id="tab-live" aria-controls="panel-live" aria-selected="true">Live projects</button>
-      <button class="tab" role="tab" id="tab-dev" aria-controls="panel-dev" aria-selected="false" tabindex="-1">Software and web</button>
-      <button class="tab" role="tab" id="tab-it" aria-controls="panel-it" aria-selected="false" tabindex="-1">IT solutions</button>
-      <button class="tab" role="tab" id="tab-media" aria-controls="panel-media" aria-selected="false" tabindex="-1">Digital media</button>
-    </div>
-
-    <div id="panel-live" role="tabpanel" aria-labelledby="tab-live" class="mt-10">
-      <h3 class="mb-2 text-2xl font-extrabold js:sr-only">Live projects</h3>
-      <ul>
-        <li class="flex flex-col gap-2 border-b border-black/20 dark:border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <h3 class="text-2xl font-extrabold"><a class="hover:underline underline-offset-4" href="https://class-scheduler.freedev.app/" target="_blank" rel="noopener noreferrer">Class Scheduler App</a></h3>
-          <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://class-scheduler.freedev.app/" target="_blank" rel="noopener noreferrer" aria-label="View project: Class Scheduler App">View project</a>
-        </li>
-        <li class="flex flex-col gap-2 border-b border-black/20 dark:border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <h3 class="text-2xl font-extrabold"><a class="hover:underline underline-offset-4" href="https://qr-attendance.freedev.app/" target="_blank" rel="noopener noreferrer">QR Attendance App</a></h3>
-          <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://qr-attendance.freedev.app/" target="_blank" rel="noopener noreferrer" aria-label="View project: QR Attendance App">View project</a>
-        </li>
-        <li class="flex flex-col gap-2 border-b border-black/20 dark:border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between">
-          <h3 class="text-2xl font-extrabold"><a class="hover:underline underline-offset-4" href="https://tgc.freehosting.dev/" target="_blank" rel="noopener noreferrer">Tentative Grade Checker App</a></h3>
-          <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://tgc.freehosting.dev/" target="_blank" rel="noopener noreferrer" aria-label="View project: Tentative Grade Checker App">View project</a>
-        </li>
-      </ul>
-    </div>
-    <div id="panel-dev" role="tabpanel" aria-labelledby="tab-dev">
-      <h3 class="mt-10 text-2xl font-extrabold js:sr-only">Software and web</h3>
-      <article class="grid gap-6 border-t border-black/20 dark:border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"><div class="min-w-0"><div data-media><div data-view="Demo" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/programming/taskmgr-app.gif" data-zoom class="block h-full w-full" aria-label="Enlarge: Task Manager app demo"><img src="assets/programming/taskmgr-app.gif" alt="Task Manager app demo" loading="lazy" decoding="async" class="h-full w-full object-contain" ></a></div></div></div></div><div><h3 class="text-2xl font-extrabold">Task Manager App</h3><p class="mt-3">A to-do app with secure login and email verification. Users add, edit and delete tasks that are automatically grouped by date, and can personalize their profile with a photo.</p></div></article><article class="grid gap-6 border-t border-black/20 dark:border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"><div class="min-w-0"><div data-media><div data-view="Admin view" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/programming/veritasvote-admin.gif" data-zoom class="block h-full w-full" aria-label="Enlarge: Student voting app, admin dashboard"><img src="assets/programming/veritasvote-admin.gif" alt="Student voting app, admin dashboard" loading="lazy" decoding="async" class="h-full w-full object-contain" ></a></div></div><div data-view="Student view" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/programming/veritasvote-student.gif" data-zoom class="block h-full w-full" aria-label="Enlarge: Student voting app, student ballot"><img src="assets/programming/veritasvote-student.gif" alt="Student voting app, student ballot" loading="lazy" decoding="async" class="h-full w-full object-contain" ></a></div></div><div data-switch class="mt-3 hidden flex-wrap gap-5" role="group" aria-label="Choose view"><button type="button" aria-pressed="true" class="switch">Admin view</button><button type="button" aria-pressed="false" class="switch">Student view</button></div></div></div><div><h3 class="text-2xl font-extrabold">Student Voting Web App</h3><p class="mt-3">A campus election system where students register with email verification and can vote only once. Admins manage voters, track votes in real time and print official results.</p></div></article><article class="grid gap-6 border-t border-black/20 dark:border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"><div class="min-w-0"><div data-media><div data-view="Preview" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/programming/wordpress-web.gif" data-zoom class="block h-full w-full" aria-label="Enlarge: WordPress school website"><img src="assets/programming/wordpress-web.gif" alt="WordPress school website" loading="lazy" decoding="async" class="h-full w-full object-contain" ></a></div></div></div></div><div><h3 class="text-2xl font-extrabold">School Website</h3><p class="mt-3">A central hub for students, parents and faculty covering school history, academic programs, news, admissions and contacts, all easy to update from the WordPress dashboard.</p></div></article>
-    </div>
-    <div id="panel-it" role="tabpanel" aria-labelledby="tab-it" class="mt-10">
-      <h3 class="mb-6 text-2xl font-extrabold js:sr-only">IT solutions</h3>
-      <div class="grid gap-x-10 gap-y-14 md:grid-cols-2"><article class="min-w-0"><div data-media><div data-view="Before" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/cable-management1.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Cluttered cabling before the work"><img src="assets/it-solutions/cable-management1.webp" alt="Cluttered cabling before the work" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div><div data-view="After" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/cable-management2.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Network rack and patch panel after the work"><img src="assets/it-solutions/cable-management2.webp" alt="Network rack and patch panel after the work" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div><div data-switch class="mt-3 hidden flex-wrap gap-5" role="group" aria-label="Choose view"><button type="button" aria-pressed="true" class="switch">Before</button><button type="button" aria-pressed="false" class="switch">After</button></div></div><div class="mt-5"><h3 class="text-2xl font-extrabold">Structured Cable Management</h3><p class="mt-3">Turned a cluttered, unsafe setup into a labeled, rack-mounted network with a patch panel. ISP modems are mounted inside the rack for central management and protection.</p></div></article><article class="min-w-0"><div data-media><div data-view="Setup" class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/network-installation2.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Computer laboratory network setup"><img src="assets/it-solutions/network-installation2.webp" alt="Computer laboratory network setup" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div><div class="min-h-0 min-w-0"><a href="assets/it-solutions/network-installation3.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Laboratory rack and patch panel"><img src="assets/it-solutions/network-installation3.webp" alt="Laboratory rack and patch panel" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div></div><div class="mt-5"><h3 class="text-2xl font-extrabold">Computer Laboratory Network</h3><p class="mt-3">Designed and installed the network for a computer laboratory: structured cabling to every workstation, a tidy rack that makes troubleshooting and expansion easier, and secure Wi-Fi for students and faculty.</p></div></article><article class="min-w-0"><div data-media><div data-view="Before" class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/recabling1.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Before: unorganized cables"><img src="assets/it-solutions/recabling1.webp" alt="Before: unorganized cables" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div><div class="min-h-0 min-w-0"><a href="assets/it-solutions/recabling2.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Before: cluttered workspace"><img src="assets/it-solutions/recabling2.webp" alt="Before: cluttered workspace" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div><div data-view="After" class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/recabling3.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: After: organized and labeled"><img src="assets/it-solutions/recabling3.webp" alt="After: organized and labeled" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div><div class="min-h-0 min-w-0"><a href="assets/it-solutions/recabling5.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: After: clean and efficient"><img src="assets/it-solutions/recabling5.webp" alt="After: clean and efficient" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div><div data-switch class="mt-3 hidden flex-wrap gap-5" role="group" aria-label="Choose view"><button type="button" aria-pressed="true" class="switch">Before</button><button type="button" aria-pressed="false" class="switch">After</button></div></div><div class="mt-5"><h3 class="text-2xl font-extrabold">Professional Recabling</h3><p class="mt-3">A hands-on class project. My students cabled the PCs to the switches while I handled the structured cabling in the rack, leaving a safer workspace that is easier to maintain.</p></div></article><article class="min-w-0"><div data-media><div data-view="Build" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/pcbuild1.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Custom built computer"><img src="assets/it-solutions/pcbuild1.webp" alt="Custom built computer" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div></div><div class="mt-5"><h3 class="text-2xl font-extrabold">Custom PC Builds</h3><p class="mt-3">PCs for gaming, productivity or general use, matched to your needs and budget. Includes compatible parts, clean cable routing, OS installation and stress testing.</p></div></article><article class="min-w-0"><div data-media><div data-view="Before" class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-mist dark:bg-navy"><div class="min-h-0 min-w-0"><a href="assets/it-solutions/pc-cleaning1.webp" data-zoom class="block h-full w-full" aria-label="Enlarge: Dust inside a PC before cleaning"><img src="assets/it-solutions/pc-cleaning1.webp" alt="Dust inside a PC before cleaning" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></div></div></div><div class="mt-5"><h3 class="text-2xl font-extrabold">PC Cleaning and Maintenance</h3><p class="mt-3">Careful cleaning of fans, heatsinks and vents with anti-static tools and compressed air to improve airflow, reduce noise and prevent overheating.</p></div></article></div>
-    </div>
-    <div id="panel-media" role="tabpanel" aria-labelledby="tab-media" class="mt-10">
-      <h3 class="mb-6 text-2xl font-extrabold js:sr-only">Digital media</h3>
-      <div class="flex flex-wrap gap-x-8 gap-y-5">
-        <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://youtube.com/@ronilogayutin/videos" target="_blank" rel="noopener noreferrer">Videos on YouTube</a>
-        <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://drive.google.com/drive/folders/1641NkHCdA4eUDoO9aeaBWJUU8HbckQr4?usp=sharing" target="_blank" rel="noopener noreferrer">Ad creatives</a>
-        <a class="font-semibold underline decoration-orange decoration-4 underline-offset-8 hover:decoration-black dark:hover:decoration-white" href="https://drive.google.com/drive/folders/1OwFjrtDhH0Kx3RFCZad3sgQ7ft9M4E1i?usp=sharing" target="_blank" rel="noopener noreferrer">Graphic design</a>
-      </div>
-      <h4 class="mt-12 mb-5 text-2xl font-extrabold">My shots</h4>
-      <ul id="gallery" class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4"><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image1.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 1 of 16"><img src="assets/gallery/image1.jpg" alt="Photograph by Ronilo Gayutin, 1 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image2.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 2 of 16"><img src="assets/gallery/image2.jpg" alt="Photograph by Ronilo Gayutin, 2 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image3.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 3 of 16"><img src="assets/gallery/image3.jpg" alt="Photograph by Ronilo Gayutin, 3 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image4.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 4 of 16"><img src="assets/gallery/image4.jpg" alt="Photograph by Ronilo Gayutin, 4 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image5.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 5 of 16"><img src="assets/gallery/image5.jpg" alt="Photograph by Ronilo Gayutin, 5 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image6.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 6 of 16"><img src="assets/gallery/image6.jpg" alt="Photograph by Ronilo Gayutin, 6 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image7.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 7 of 16"><img src="assets/gallery/image7.jpg" alt="Photograph by Ronilo Gayutin, 7 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy "><a href="assets/gallery/image8.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 8 of 16"><img src="assets/gallery/image8.jpg" alt="Photograph by Ronilo Gayutin, 8 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image9.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 9 of 16"><img src="assets/gallery/image9.jpg" alt="Photograph by Ronilo Gayutin, 9 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image10.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 10 of 16"><img src="assets/gallery/image10.jpg" alt="Photograph by Ronilo Gayutin, 10 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image11.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 11 of 16"><img src="assets/gallery/image11.jpg" alt="Photograph by Ronilo Gayutin, 11 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image12.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 12 of 16"><img src="assets/gallery/image12.jpg" alt="Photograph by Ronilo Gayutin, 12 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image13.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 13 of 16"><img src="assets/gallery/image13.jpg" alt="Photograph by Ronilo Gayutin, 13 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image14.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 14 of 16"><img src="assets/gallery/image14.jpg" alt="Photograph by Ronilo Gayutin, 14 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image15.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 15 of 16"><img src="assets/gallery/image15.jpg" alt="Photograph by Ronilo Gayutin, 15 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li><li class="aspect-square overflow-hidden bg-mist dark:bg-navy extra"><a href="assets/gallery/image16.jpg" data-zoom class="block h-full w-full" aria-label="Enlarge: Photograph by Ronilo Gayutin, 16 of 16"><img src="assets/gallery/image16.jpg" alt="Photograph by Ronilo Gayutin, 16 of 16" loading="lazy" decoding="async" class="h-full w-full object-cover" ></a></li></ul>
-      <button id="more" type="button" class="btn mt-8 hidden bg-black text-white hover:bg-navy dark:bg-orange dark:text-black dark:hover:bg-white" aria-expanded="false" aria-controls="gallery">Show all 16 photos</button>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="bg-orange py-20 sm:py-28 dark:bg-navy dark:text-white">
-  <div class="wrap">
-    <div class="mx-auto max-w-xl text-center">
-      <h2 class="h2">Let’s connect</h2>
-      <p class="mt-4">Have a question or a project in mind? Send me a message.</p>
-      <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-8 space-y-3 text-left">
-        <input type="hidden" name="form-name" value="contact">
-        <p class="hidden"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <div class="grid gap-3 sm:grid-cols-2">
-          <label class="block"><span class="sr-only">Your name</span><input class="field" name="name" placeholder="Your name" autocomplete="name" maxlength="100" required></label>
-          <label class="block"><span class="sr-only">Your email</span><input class="field" name="email" placeholder="Your email" type="email" autocomplete="email" maxlength="150" required></label>
+    <main id="main">
+      <section id="home">
+        <div
+          class="wrap grid gap-10 py-10 md:grid-cols-[1.2fr_1fr] md:items-center md:gap-12 md:py-16 lg:min-h-[calc(100svh-4rem)]"
+        >
+          <div>
+            <h1>
+              <span
+                class="block text-[clamp(3.25rem,14vw,5.5rem)] leading-[.92] tracking-tight md:text-[clamp(3.25rem,8.2vw,7rem)]"
+                >Ronilo Gayutin III</span
+              >
+              <span
+                class="mt-6 block text-xl font-semibold text-electric sm:text-2xl"
+                >Web developer, IT support and part-time faculty</span
+              >
+            </h1>
+            <p class="mt-4 max-w-md">
+              I’m from Palawan. I make web apps, fix computers and networks, and
+              teach programming in Puerto Princesa City.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
+              <a
+                href="#projects"
+                class="btn bg-sunset text-midnight hover:bg-white"
+                >See my work</a
+              >
+              <a
+                id="cv"
+                href="assets/Ronilo-Gayutin-CV.pdf"
+                download
+                class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                >Download CV</a
+              >
+            </div>
+          </div>
+          <div class="portrait" id="portrait">
+            <div class="frame">
+              <img
+                src="assets/images/portrait.webp"
+                alt="Portrait of Ronilo Gayutin III"
+                fetchpriority="high"
+                width="640"
+                height="800"
+              />
+              <img
+                class="tone"
+                src="assets/images/portrait.webp"
+                alt=""
+                aria-hidden="true"
+                width="640"
+                height="800"
+              />
+            </div>
+          </div>
         </div>
-        <label class="block"><span class="sr-only">Subject</span><input class="field" name="subject" placeholder="Subject" maxlength="150" required></label>
-        <label class="block"><span class="sr-only">Your message</span><textarea class="field" name="message" placeholder="Your message" rows="5" required maxlength="3000"></textarea></label>
-        <button type="submit" class="btn w-full bg-black text-white hover:bg-navy dark:bg-orange dark:text-black dark:hover:bg-white disabled:opacity-60">Send message</button>
-        <p id="form-status" role="status" aria-live="polite" class="text-center font-semibold"></p>
-      </form>
-      <ul class="mt-6 flex justify-center gap-8 font-semibold">
-        <li><a class="hover:underline underline-offset-4" href="https://ph.linkedin.com/in/ronilogayutind3rd" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a class="hover:underline underline-offset-4" href="https://www.facebook.com/ronilo.gayutin/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-        <li><a class="hover:underline underline-offset-4" href="https://youtube.com/@ronilogayutin" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-</main>
+      </section>
 
-<footer class="on-dark bg-black py-10 dark:border-t dark:border-white/20 text-base text-white">
-  <div class="wrap flex flex-col justify-between gap-4 sm:flex-row">
-    <p>© <span id="year">2026</span> Ronilo Gayutin III. All rights reserved.</p>
-    <a href="#home" class="underline underline-offset-4 hover:text-orange">Back to top</a>
-  </div>
-</footer>
+      <section id="about" class="on-dark bg-electric py-20 text-white sm:py-28">
+        <div class="wrap about">
+          <figure class="about-photo">
+            <img
+              src="assets/images/photog.webp"
+              alt="Ronilo Gayutin III with his camera"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover"
+            />
+          </figure>
+          <div class="about-text">
+            <h2 class="h2">About me</h2>
+            <p class="mt-6">
+              For nearly 8 years I was the
+              <strong>system and network administrator</strong>,
+              <strong>computer technician</strong> and
+              <strong>web administrator</strong> at a prominent school in
+              Palawan. I looked after its IT infrastructure, kept the network
+              running and helped people when things broke.
+            </p>
+            <p class="mt-4">
+              Now I teach <strong>programming</strong>,
+              <strong>computer networks</strong> and
+              <strong>web development</strong> part-time. Teaching keeps me
+              studying too, through online training and by trying new tools.
+            </p>
+            <p class="mt-4">
+              Outside class I take photos, edit video and run marathons. The
+              camera trained me to notice details, which helps when I design a
+              screen.
+            </p>
+            <dl class="mt-10 divide-y divide-white/25 border-y border-white/25">
+              <div class="fact">
+                <dt>Education</dt>
+                <dd>BS Computer Science, Holy Trinity University</dd>
+              </div>
+              <div class="fact">
+                <dt>Eligibility</dt>
+                <dd>Civil Service (Professional) Passer</dd>
+              </div>
+              <div class="fact">
+                <dt>Based in</dt>
+                <dd>Puerto Princesa City, Philippines</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
 
-<dialog id="lightbox" class="m-auto max-h-[92svh] w-[min(94vw,70rem)] bg-transparent text-white backdrop:bg-black/95" aria-label="Image viewer">
-  <button type="button" id="lb-close" class="btn mb-3 ml-auto flex bg-white text-black">Close</button>
-  <img id="lb-img" alt="" class="mx-auto max-h-[75svh] max-w-full object-contain">
-  <p id="lb-cap" class="mt-3 text-center"></p>
-</dialog>
-<script>
-/* Skeleton placeholders: shown on each picture's box until the picture arrives.
+      <section id="skills" class="py-20 sm:py-28">
+        <div class="wrap">
+          <h2 class="h2">Skills</h2>
+          <div
+            class="mt-10 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            <div>
+              <h3 class="border-b-4 border-sunset pb-2 text-lg font-extrabold">
+                Web and programming
+              </h3>
+              <ul class="mt-4 space-y-2">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>WordPress</li>
+                <li>VB.Net</li>
+                <li>Python</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="border-b-4 border-sunset pb-2 text-lg font-extrabold">
+                Frameworks and libraries
+              </h3>
+              <ul class="mt-4 space-y-2">
+                <li>React Native</li>
+                <li>Laravel</li>
+                <li>Bootstrap</li>
+                <li>Tailwind CSS</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="border-b-4 border-sunset pb-2 text-lg font-extrabold">
+                Databases and systems
+              </h3>
+              <ul class="mt-4 space-y-2">
+                <li>MySQL</li>
+                <li>Microsoft SQL Server</li>
+                <li>Microsoft Windows</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="border-b-4 border-sunset pb-2 text-lg font-extrabold">
+                Design and productivity
+              </h3>
+              <ul class="mt-4 space-y-2">
+                <li>Figma</li>
+                <li>Adobe XD</li>
+                <li>Photoshop</li>
+                <li>Premiere Pro</li>
+                <li>Canva</li>
+                <li>VS Code</li>
+                <li>Microsoft Office</li>
+                <li>Google Cloud</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="border-b-4 border-sunset pb-2 text-lg font-extrabold">
+                IT support
+              </h3>
+              <ul class="mt-4 space-y-2">
+                <li>Hardware installation and troubleshooting</li>
+                <li>Software installation and configuration</li>
+                <li>Network installation and troubleshooting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="certifications"
+        class="border-t border-white/25 py-20 sm:py-24"
+      >
+        <div class="wrap">
+          <h2 class="h2">Certifications and badges</h2>
+          <p class="mt-4 max-w-xl">
+            From online training, including Google Cybersecurity, Google IT
+            Support, and web design.
+          </p>
+          <ul
+            class="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 lg:grid-cols-6"
+          >
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/google-cybersec.webp"
+                  alt="Google Cybersecurity badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Google Cybersecurity</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/google-it.webp"
+                  alt="Google IT Support badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Google IT Support</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/intro-cybersecurity.webp"
+                  alt="Intro to Cybersecurity badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Intro to Cybersecurity</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/cybersecurity-basics.webp"
+                  alt="Cybersecurity Basics badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Cybersecurity Basics</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/cybersecurity-foundation.webp"
+                  alt="Cybersecurity Foundation badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">
+                Cybersecurity Foundation
+              </p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/network-security.webp"
+                  alt="Network Security badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Network Security</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/network-defense.webp"
+                  alt="Network Defense badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Network Defense</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/networking-essentials.webp"
+                  alt="Networking Essentials badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Networking Essentials</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/os-administration.webp"
+                  alt="OS Administration badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">OS Administration</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/hardware-basics.webp"
+                  alt="Hardware Basics badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">Hardware Basics</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/html-essentials.webp"
+                  alt="HTML Essentials badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">HTML Essentials</p>
+            </li>
+            <li class="badge text-center" tabindex="0">
+              <div class="grid aspect-square place-items-center p-2">
+                <img
+                  src="assets/badges/css-essentials.webp"
+                  alt="CSS Essentials badge"
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-full max-w-full object-contain"
+                />
+              </div>
+              <p class="mt-2 text-base leading-snug">CSS Essentials</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="py-20 sm:py-28">
+        <div class="wrap">
+          <h2 class="h2">Projects</h2>
+          <div
+            id="tabs"
+            class="mt-8 hidden flex-wrap gap-x-8 border-b border-white/25 border-white/25 js:flex"
+            role="tablist"
+            aria-label="Project type"
+          >
+            <button
+              class="tab"
+              role="tab"
+              id="tab-live"
+              aria-controls="panel-live"
+              aria-selected="true"
+            >
+              Live projects
+            </button>
+            <button
+              class="tab"
+              role="tab"
+              id="tab-dev"
+              aria-controls="panel-dev"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Software and web
+            </button>
+            <button
+              class="tab"
+              role="tab"
+              id="tab-it"
+              aria-controls="panel-it"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              IT solutions
+            </button>
+            <button
+              class="tab"
+              role="tab"
+              id="tab-media"
+              aria-controls="panel-media"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Digital media
+            </button>
+          </div>
+
+          <div
+            id="panel-live"
+            role="tabpanel"
+            aria-labelledby="tab-live"
+            class="mt-10"
+          >
+            <h3 class="mb-2 text-2xl font-extrabold js:sr-only">
+              Live projects
+            </h3>
+            <ul>
+              <li
+                class="flex flex-col gap-2 border-b border-white/25 border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between"
+              >
+                <h3 class="text-2xl font-extrabold">
+                  <a
+                    class="hover:underline underline-offset-4"
+                    href="https://class-scheduler.freedev.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Class Scheduler App</a
+                  >
+                </h3>
+                <a
+                  class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                  href="https://class-scheduler.freedev.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View project: Class Scheduler App"
+                  >View project</a
+                >
+              </li>
+              <li
+                class="flex flex-col gap-2 border-b border-white/25 border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between"
+              >
+                <h3 class="text-2xl font-extrabold">
+                  <a
+                    class="hover:underline underline-offset-4"
+                    href="https://qr-attendance.freedev.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >QR Attendance App</a
+                  >
+                </h3>
+                <a
+                  class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                  href="https://qr-attendance.freedev.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View project: QR Attendance App"
+                  >View project</a
+                >
+              </li>
+              <li
+                class="flex flex-col gap-2 border-b border-white/25 border-white/25 py-6 sm:flex-row sm:items-center sm:justify-between"
+              >
+                <h3 class="text-2xl font-extrabold">
+                  <a
+                    class="hover:underline underline-offset-4"
+                    href="https://tgc.freehosting.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Tentative Grade Checker App</a
+                  >
+                </h3>
+                <a
+                  class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                  href="https://tgc.freehosting.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View project: Tentative Grade Checker App"
+                  >View project</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div id="panel-dev" role="tabpanel" aria-labelledby="tab-dev">
+            <h3 class="mt-10 text-2xl font-extrabold js:sr-only">
+              Software and web
+            </h3>
+            <article
+              class="grid gap-6 border-t border-white/25 border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"
+            >
+              <div class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Demo"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/programming/taskmgr-app.gif"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Task Manager app demo"
+                        ><img
+                          src="assets/programming/taskmgr-app.gif"
+                          alt="Task Manager app demo"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-contain"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-2xl font-extrabold">Task Manager App</h3>
+                <p class="mt-3">
+                  A to-do app with secure login and email verification. Users
+                  add, edit and delete tasks that are automatically grouped by
+                  date, and can personalize their profile with a photo.
+                </p>
+              </div>
+            </article>
+            <article
+              class="grid gap-6 border-t border-white/25 border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"
+            >
+              <div class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Admin view"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/programming/veritasvote-admin.gif"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Student voting app, admin dashboard"
+                        ><img
+                          src="assets/programming/veritasvote-admin.gif"
+                          alt="Student voting app, admin dashboard"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-contain"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-view="Student view"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/programming/veritasvote-student.gif"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Student voting app, student ballot"
+                        ><img
+                          src="assets/programming/veritasvote-student.gif"
+                          alt="Student voting app, student ballot"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-contain"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-switch
+                    class="mt-3 hidden flex-wrap gap-5"
+                    role="group"
+                    aria-label="Choose view"
+                  >
+                    <button type="button" aria-pressed="true" class="switch">
+                      Admin view</button
+                    ><button type="button" aria-pressed="false" class="switch">
+                      Student view
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-2xl font-extrabold">Student Voting Web App</h3>
+                <p class="mt-3">
+                  A campus election system where students register with email
+                  verification and can vote only once. Admins manage voters,
+                  track votes in real time and print official results.
+                </p>
+              </div>
+            </article>
+            <article
+              class="grid gap-6 border-t border-white/25 border-white/25 py-10 lg:grid-cols-[1.4fr_1fr] lg:gap-12"
+            >
+              <div class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Preview"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/programming/wordpress-web.gif"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: WordPress school website"
+                        ><img
+                          src="assets/programming/wordpress-web.gif"
+                          alt="WordPress school website"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-contain"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-2xl font-extrabold">School Website</h3>
+                <p class="mt-3">
+                  A central hub for students, parents and faculty covering
+                  school history, academic programs, news, admissions and
+                  contacts, all easy to update from the WordPress dashboard.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div
+            id="panel-it"
+            role="tabpanel"
+            aria-labelledby="tab-it"
+            class="mt-10"
+          >
+            <h3 class="mb-6 text-2xl font-extrabold js:sr-only">
+              IT solutions
+            </h3>
+            <div class="grid gap-x-10 gap-y-14 md:grid-cols-2">
+              <article class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Before"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/cable-management1.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Cluttered cabling before the work"
+                        ><img
+                          src="assets/it-solutions/cable-management1.webp"
+                          alt="Cluttered cabling before the work"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-view="After"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/cable-management2.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Network rack and patch panel after the work"
+                        ><img
+                          src="assets/it-solutions/cable-management2.webp"
+                          alt="Network rack and patch panel after the work"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-switch
+                    class="mt-3 hidden flex-wrap gap-5"
+                    role="group"
+                    aria-label="Choose view"
+                  >
+                    <button type="button" aria-pressed="true" class="switch">
+                      Before</button
+                    ><button type="button" aria-pressed="false" class="switch">
+                      After
+                    </button>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <h3 class="text-2xl font-extrabold">
+                    Structured Cable Management
+                  </h3>
+                  <p class="mt-3">
+                    Turned a cluttered, unsafe setup into a labeled,
+                    rack-mounted network with a patch panel. ISP modems are
+                    mounted inside the rack for central management and
+                    protection.
+                  </p>
+                </div>
+              </article>
+              <article class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Setup"
+                    class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/network-installation2.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Computer laboratory network setup"
+                        ><img
+                          src="assets/it-solutions/network-installation2.webp"
+                          alt="Computer laboratory network setup"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/network-installation3.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Laboratory rack and patch panel"
+                        ><img
+                          src="assets/it-solutions/network-installation3.webp"
+                          alt="Laboratory rack and patch panel"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <h3 class="text-2xl font-extrabold">
+                    Computer Laboratory Network
+                  </h3>
+                  <p class="mt-3">
+                    Designed and installed the network for a computer
+                    laboratory: structured cabling to every workstation, a tidy
+                    rack that makes troubleshooting and expansion easier, and
+                    secure Wi-Fi for students and faculty.
+                  </p>
+                </div>
+              </article>
+              <article class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Before"
+                    class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/recabling1.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Before: unorganized cables"
+                        ><img
+                          src="assets/it-solutions/recabling1.webp"
+                          alt="Before: unorganized cables"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/recabling2.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Before: cluttered workspace"
+                        ><img
+                          src="assets/it-solutions/recabling2.webp"
+                          alt="Before: cluttered workspace"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-view="After"
+                    class="grid grid-cols-2 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/recabling3.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: After: organized and labeled"
+                        ><img
+                          src="assets/it-solutions/recabling3.webp"
+                          alt="After: organized and labeled"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/recabling5.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: After: clean and efficient"
+                        ><img
+                          src="assets/it-solutions/recabling5.webp"
+                          alt="After: clean and efficient"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                  <div
+                    data-switch
+                    class="mt-3 hidden flex-wrap gap-5"
+                    role="group"
+                    aria-label="Choose view"
+                  >
+                    <button type="button" aria-pressed="true" class="switch">
+                      Before</button
+                    ><button type="button" aria-pressed="false" class="switch">
+                      After
+                    </button>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <h3 class="text-2xl font-extrabold">
+                    Professional Recabling
+                  </h3>
+                  <p class="mt-3">
+                    A hands-on class project. My students cabled the PCs to the
+                    switches while I handled the structured cabling in the rack,
+                    leaving a safer workspace that is easier to maintain.
+                  </p>
+                </div>
+              </article>
+              <article class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Build"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/pcbuild1.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Custom built computer"
+                        ><img
+                          src="assets/it-solutions/pcbuild1.webp"
+                          alt="Custom built computer"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <h3 class="text-2xl font-extrabold">Custom PC Builds</h3>
+                  <p class="mt-3">
+                    PCs for gaming, productivity or general use, matched to your
+                    needs and budget. Includes compatible parts, clean cable
+                    routing, OS installation and stress testing.
+                  </p>
+                </div>
+              </article>
+              <article class="min-w-0">
+                <div data-media>
+                  <div
+                    data-view="Before"
+                    class="grid grid-cols-1 aspect-[4/3] gap-1 overflow-hidden bg-midnight"
+                  >
+                    <div class="min-h-0 min-w-0">
+                      <a
+                        href="assets/it-solutions/pc-cleaning1.webp"
+                        data-zoom
+                        class="block h-full w-full"
+                        aria-label="Enlarge: Dust inside a PC before cleaning"
+                        ><img
+                          src="assets/it-solutions/pc-cleaning1.webp"
+                          alt="Dust inside a PC before cleaning"
+                          loading="lazy"
+                          decoding="async"
+                          class="h-full w-full object-cover"
+                      /></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-5">
+                  <h3 class="text-2xl font-extrabold">
+                    PC Cleaning and Maintenance
+                  </h3>
+                  <p class="mt-3">
+                    Careful cleaning of fans, heatsinks and vents with
+                    anti-static tools and compressed air to improve airflow,
+                    reduce noise and prevent overheating.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div
+            id="panel-media"
+            role="tabpanel"
+            aria-labelledby="tab-media"
+            class="mt-10"
+          >
+            <h3 class="mb-6 text-2xl font-extrabold js:sr-only">
+              Digital media
+            </h3>
+            <div class="flex flex-wrap gap-x-8 gap-y-5">
+              <a
+                class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                href="https://youtube.com/@ronilogayutin/videos"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Videos on YouTube</a
+              >
+              <a
+                class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                href="https://drive.google.com/drive/folders/1641NkHCdA4eUDoO9aeaBWJUU8HbckQr4?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ad creatives</a
+              >
+              <a
+                class="font-semibold underline decoration-sunset decoration-4 underline-offset-8 hover:text-sunset"
+                href="https://drive.google.com/drive/folders/1OwFjrtDhH0Kx3RFCZad3sgQ7ft9M4E1i?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Graphic design</a
+              >
+            </div>
+            <h4 class="mt-12 mb-5 text-2xl font-extrabold">My shots</h4>
+            <ul
+              id="gallery"
+              class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4"
+            >
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image1.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 1 of 16"
+                  ><img
+                    src="assets/gallery/image1.jpg"
+                    alt="Photograph by Ronilo Gayutin, 1 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image2.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 2 of 16"
+                  ><img
+                    src="assets/gallery/image2.jpg"
+                    alt="Photograph by Ronilo Gayutin, 2 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image3.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 3 of 16"
+                  ><img
+                    src="assets/gallery/image3.jpg"
+                    alt="Photograph by Ronilo Gayutin, 3 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image4.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 4 of 16"
+                  ><img
+                    src="assets/gallery/image4.jpg"
+                    alt="Photograph by Ronilo Gayutin, 4 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image5.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 5 of 16"
+                  ><img
+                    src="assets/gallery/image5.jpg"
+                    alt="Photograph by Ronilo Gayutin, 5 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image6.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 6 of 16"
+                  ><img
+                    src="assets/gallery/image6.jpg"
+                    alt="Photograph by Ronilo Gayutin, 6 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image7.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 7 of 16"
+                  ><img
+                    src="assets/gallery/image7.jpg"
+                    alt="Photograph by Ronilo Gayutin, 7 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li class="aspect-square overflow-hidden bg-midnight">
+                <a
+                  href="assets/gallery/image8.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 8 of 16"
+                  ><img
+                    src="assets/gallery/image8.jpg"
+                    alt="Photograph by Ronilo Gayutin, 8 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image9.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 9 of 16"
+                  ><img
+                    src="assets/gallery/image9.jpg"
+                    alt="Photograph by Ronilo Gayutin, 9 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image10.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 10 of 16"
+                  ><img
+                    src="assets/gallery/image10.jpg"
+                    alt="Photograph by Ronilo Gayutin, 10 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image11.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 11 of 16"
+                  ><img
+                    src="assets/gallery/image11.jpg"
+                    alt="Photograph by Ronilo Gayutin, 11 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image12.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 12 of 16"
+                  ><img
+                    src="assets/gallery/image12.jpg"
+                    alt="Photograph by Ronilo Gayutin, 12 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image13.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 13 of 16"
+                  ><img
+                    src="assets/gallery/image13.jpg"
+                    alt="Photograph by Ronilo Gayutin, 13 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image14.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 14 of 16"
+                  ><img
+                    src="assets/gallery/image14.jpg"
+                    alt="Photograph by Ronilo Gayutin, 14 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image15.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 15 of 16"
+                  ><img
+                    src="assets/gallery/image15.jpg"
+                    alt="Photograph by Ronilo Gayutin, 15 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+              <li
+                class="aspect-square overflow-hidden bg-midnight extra"
+              >
+                <a
+                  href="assets/gallery/image16.jpg"
+                  data-zoom
+                  class="block h-full w-full"
+                  aria-label="Enlarge: Photograph by Ronilo Gayutin, 16 of 16"
+                  ><img
+                    src="assets/gallery/image16.jpg"
+                    alt="Photograph by Ronilo Gayutin, 16 of 16"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                /></a>
+              </li>
+            </ul>
+            <button
+              id="more"
+              type="button"
+              class="btn mt-8 hidden bg-sunset text-midnight hover:bg-white"
+              aria-expanded="false"
+              aria-controls="gallery"
+            >
+              Show all 16 photos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="bg-midnight py-20 text-white sm:py-28"
+      >
+        <div class="wrap">
+          <div class="mx-auto max-w-xl text-center">
+            <h2 class="h2">Let’s connect</h2>
+            <p class="mt-4">
+              Have a question or a project in mind? Send me a message.
+            </p>
+            <form
+              id="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              class="mt-8 space-y-3 text-left"
+              netlify
+            >
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="hidden">
+                <label
+                  >Leave this empty
+                  <input name="bot-field" tabindex="-1" autocomplete="off"
+                /></label>
+              </p>
+              <div class="grid gap-3 sm:grid-cols-2">
+                <label class="block"
+                  ><span class="sr-only">Your name</span
+                  ><input
+                    class="field"
+                    name="name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    maxlength="100"
+                    required
+                /></label>
+                <label class="block"
+                  ><span class="sr-only">Your email</span
+                  ><input
+                    class="field"
+                    name="email"
+                    placeholder="Your email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="150"
+                    required
+                /></label>
+              </div>
+              <label class="block"
+                ><span class="sr-only">Subject</span
+                ><input
+                  class="field"
+                  name="subject"
+                  placeholder="Subject"
+                  maxlength="150"
+                  required
+              /></label>
+              <label class="block"
+                ><span class="sr-only">Your message</span
+                ><textarea
+                  class="field"
+                  name="message"
+                  placeholder="Your message"
+                  rows="5"
+                  required
+                  maxlength="3000"
+                ></textarea>
+              </label>
+              <button
+                type="submit"
+                class="btn w-full bg-sunset text-midnight hover:bg-white disabled:opacity-60"
+              >
+                Send message
+              </button>
+              <p
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                class="text-center font-semibold"
+              ></p>
+            </form>
+            <ul class="mt-6 flex justify-center gap-8 font-semibold">
+              <li>
+                <a
+                  class="hover:underline underline-offset-4"
+                  href="https://ph.linkedin.com/in/ronilogayutind3rd"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:underline underline-offset-4"
+                  href="https://www.facebook.com/ronilo.gayutin/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Facebook</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:underline underline-offset-4"
+                  href="https://youtube.com/@ronilogayutin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >YouTube</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="on-dark bg-midnight py-10 border-t border-white/25 text-base text-white"
+    >
+      <div class="wrap flex flex-col justify-between gap-4 sm:flex-row">
+        <p>
+          © <span id="year">2026</span> Ronilo Gayutin III. All rights reserved.
+        </p>
+        <a href="#home" class="underline underline-offset-4 hover:text-sunset"
+          >Back to top</a
+        >
+      </div>
+    </footer>
+
+    <dialog
+      id="lightbox"
+      class="m-auto max-h-[92svh] w-[min(94vw,70rem)] bg-transparent text-white backdrop:bg-midnight/95"
+      aria-label="Image viewer"
+    >
+      <button
+        type="button"
+        id="lb-close"
+        class="btn mb-3 ml-auto flex bg-sunset text-midnight"
+      >
+        Close
+      </button>
+      <img
+        id="lb-img"
+        alt=""
+        class="mx-auto max-h-[75svh] max-w-full object-contain"
+      />
+      <p id="lb-cap" class="mt-3 text-center"></p>
+    </dialog>
+    <script>
+      /* Skeleton placeholders: shown on each picture's box until the picture arrives.
    Kept inline so it works before other files finish downloading on slow connections. */
-document.querySelectorAll('main img:not([aria-hidden])').forEach(function (img) {
-  if (img.complete) return;
-  var box = img.parentElement;
-  box.classList.add('sk');
-  function done() {
-    /* wait a tick: a missing local image may be retried from the live site */
-    setTimeout(function () { if (img.complete) box.classList.remove('sk'); });
-  }
-  img.addEventListener('load', done);
-  img.addEventListener('error', done);
-});
-</script>
-</body>
+      document
+        .querySelectorAll("main img:not([aria-hidden])")
+        .forEach(function (img) {
+          if (img.complete) return;
+          var box = img.parentElement;
+          box.classList.add("sk");
+          function done() {
+            /* wait a tick: a missing local image may be retried from the live site */
+            setTimeout(function () {
+              if (img.complete) box.classList.remove("sk");
+            });
+          }
+          img.addEventListener("load", done);
+          img.addEventListener("error", done);
+        });
+    </script>
+  </body>
 </html>

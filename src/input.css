@@ -6,9 +6,9 @@
 @custom-variant js (html.js &);
 
 @theme {
-  --color-navy: #14213d;
-  --color-orange: #fca311;
-  --color-mist: #e5e5e5;
+  --color-midnight: #0b1020;
+  --color-electric: #2563eb;
+  --color-sunset: #f97316;
   --color-black: #000000;
   --color-white: #ffffff;
   --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
@@ -19,32 +19,31 @@
 @font-face { font-family: "Fira Sans"; src: url("fonts/firasans-extrabold.woff") format("woff"); font-weight: 800; font-display: swap; }
 
 @layer base {
-  html { color-scheme: light dark; scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  html { color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 4rem; }
   h1, h2 { font-weight: 800; text-wrap: balance; }
   strong { font-weight: 600; }
   button { cursor: pointer; }
-  :focus-visible { outline: 3px solid #000000; outline-offset: 3px; }
-  @media (prefers-color-scheme: dark) { :focus-visible { outline-color: #fca311; } }
-  .on-dark :focus-visible, #lightbox :focus-visible { outline-color: #fca311; }
+  :focus-visible { outline: 3px solid var(--color-sunset); outline-offset: 3px; }
+  .on-dark :focus-visible, #lightbox :focus-visible { outline-color: var(--color-sunset); }
 }
 
 @layer components {
   .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
   .h2 { @apply text-4xl leading-none tracking-tight sm:text-5xl; }
   .btn { @apply inline-flex min-h-12 items-center justify-center px-7 py-3 font-semibold transition-colors; }
-  .navlink { @apply block border-b-4 border-transparent py-2 text-base hover:border-mist dark:hover:border-white/40 aria-[current=true]:border-orange md:py-1; }
-  .tab { @apply -mb-px border-b-4 border-transparent py-3 font-semibold hover:border-mist dark:hover:border-white/40 aria-selected:border-orange; }
-  .switch { @apply border-b-4 border-transparent text-base aria-pressed:border-orange aria-pressed:font-semibold; }
-  .field { @apply block w-full border-0 bg-white px-4 py-3 placeholder:text-black/60 dark:bg-black dark:text-white dark:placeholder:text-white/60; }
+  .navlink { @apply block border-b-4 border-transparent py-2 text-base hover:border-white/40 aria-[current=true]:border-sunset md:py-1; }
+  .tab { @apply -mb-px border-b-4 border-transparent py-3 font-semibold hover:border-white/40 aria-selected:border-sunset; }
+  .switch { @apply border-b-4 border-transparent text-base aria-pressed:border-sunset aria-pressed:font-semibold; }
+  .field { @apply block w-full border border-white/25 bg-midnight px-4 py-3 text-white placeholder:text-white/60; }
   .fact { @apply grid gap-1 py-4 sm:grid-cols-[9rem_1fr]; }
-  .fact dt { @apply text-orange; }
+  .fact dt { @apply font-semibold text-white; }
 }
 
-/* Hero photo: moves with the cursor, orange block drifts the other way */
+/* Hero photo: moves with the cursor, sunset block drifts the other way */
 .portrait { --x: 0; --y: 0; position: relative; width: min(100% - 1.25rem, 26rem); margin: 0 auto 1.25rem; perspective: 900px; }
-.portrait::before { content: ""; position: absolute; inset: 0; background: #fca311;
+.portrait::before { content: ""; position: absolute; inset: 0; background: var(--color-sunset);
   translate: calc(1.25rem - var(--x) * 24px) calc(1.25rem - var(--y) * 24px); transition: translate .25s ease-out; }
-.frame { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #14213d;
+.frame { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-electric);
   translate: calc(var(--x) * 44px) calc(var(--y) * 36px);
   transform: rotateY(calc(var(--x) * 9deg)) rotateX(calc(var(--y) * -9deg));
   transition: translate .25s ease-out, transform .25s ease-out, --r .35s ease; }
@@ -64,18 +63,18 @@
 .about-photo { aspect-ratio: 4 / 5; max-width: 24rem; margin: 0 auto 2.5rem; overflow: hidden; }
 .about-text { max-width: 42rem; margin-inline: auto; }
 
-/* Desktop: hovering reveals a large photo (wipe and settle) with an orange block behind it */
+/* Desktop: hovering reveals a large photo (wipe and settle) with a sunset block behind it */
 @media (min-width: 48rem) and (hover: hover) {
   .about { position: relative; container-type: inline-size; --p: min(29rem, 43cqi); --w: min(38rem, 100cqi - var(--p) - 3rem); }
   .about-photo { position: absolute; left: 2rem; top: 50%; width: var(--p); max-width: none; margin: 0; overflow: visible;
     translate: 0 -50%; pointer-events: none; }
-  .about-photo img { clip-path: inset(0 100% 0 0); scale: 1.08; box-shadow: 0 0 0 #fca311;
+  .about-photo img { clip-path: inset(0 100% 0 0); scale: 1.08; box-shadow: 0 0 0 var(--color-sunset);
     transition: clip-path .7s cubic-bezier(.7,0,.2,1), scale .7s ease, translate .35s ease, box-shadow .35s ease; }
   .about-text { width: var(--w); margin-inline: calc((100% - var(--w)) / 2) 0; transition: margin .6s cubic-bezier(.2,.8,.2,1); }
   #about:hover .about-text { margin-left: calc(100% - var(--w)); }
   #about:hover .about-photo { pointer-events: auto; }
-  #about:hover .about-photo img { clip-path: inset(-2rem); scale: 1; box-shadow: 1.25rem 1.25rem 0 #fca311; }
-  #about:hover .about-photo:hover img { translate: -.4rem -.4rem; box-shadow: 1.75rem 1.75rem 0 #fca311; }
+  #about:hover .about-photo img { clip-path: inset(-2rem); scale: 1; box-shadow: 1.25rem 1.25rem 0 var(--color-sunset); }
+  #about:hover .about-photo:hover img { translate: -.4rem -.4rem; box-shadow: 1.75rem 1.75rem 0 var(--color-sunset); }
 }
 @media (min-width: 64rem) and (hover: hover) { .about { min-height: 38rem; align-content: center; } }
 
@@ -88,7 +87,7 @@
 /* Badges: grow, lift and glow */
 .badge img { transition: scale .3s cubic-bezier(.3,1.6,.5,1), translate .3s ease, rotate .3s ease, filter .3s ease; }
 .badge:hover img, .badge:focus-visible img { scale: 1.15; translate: 0 -6px; rotate: -3deg;
-  filter: drop-shadow(0 10px 12px rgb(252 163 17 / .65)); }
+  filter: drop-shadow(0 10px 12px color-mix(in srgb, var(--color-sunset) 65%, transparent)); }
 
 @media (prefers-reduced-motion: no-preference) {
   .portrait::before { animation: slide .7s .25s cubic-bezier(.2,.8,.2,1) backwards; }
@@ -115,11 +114,10 @@
 :where(.sk) { position: relative; }
 .sk > img { opacity: 0; }
 .sk::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
-  --base: #e5e5e5; --shine: #ffffff;
+  --base: var(--color-midnight); --shine: color-mix(in srgb, var(--color-midnight) 85%, var(--color-electric));
   background: linear-gradient(100deg, var(--base) 35%, var(--shine) 50%, var(--base) 65%) var(--base);
   background-size: 300% 100%; }
-.frame.sk::after { --base: #14213d; --shine: #2b3a5c; }
-@media (prefers-color-scheme: dark) { .sk::after { --base: #14213d; --shine: #2b3a5c; } }
+.frame.sk::after { --base: var(--color-electric); --shine: color-mix(in srgb, var(--color-electric) 80%, var(--color-white)); }
 @media (prefers-reduced-motion: no-preference) {
   .sk::after { animation: shimmer 1.4s linear infinite; }
   @keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
